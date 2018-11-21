@@ -57,3 +57,4 @@ Redes Sociais - Arte e Forma
 * Quip: https://quip.com/bmGcA3dKz7Qa
 * Trello: https://trello.com/b/CbqrY3ix/arte-e-forma-news
 * Specificfeeds: https://www.specificfeeds.com/user/arteeforma
+* Telegra.ph: https://telegra.ph/Arte-e-Forma-11-21
